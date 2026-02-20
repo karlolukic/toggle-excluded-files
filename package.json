@@ -1,0 +1,51 @@
+{
+    "name": "toggle-excluded-files",
+    "displayName": "Toggle Excluded Files",
+    "description": "Toggle hidden files in the Explorer sidebar with a keyboard shortcut — like Cmd+Shift+. in Finder.",
+    "version": "1.0.0",
+    "publisher": "karlolukic",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/karlolukic/toggle-excluded-files"
+    },
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "keywords": [
+        "files",
+        "exclude",
+        "hidden",
+        "toggle",
+        "explorer",
+        "cursor"
+    ],
+    "extensionKind": [
+        "ui",
+        "workspace"
+    ],
+    "activationEvents": [
+        "*",
+        "onStartupFinished",
+        "onCommand:toggleExcludedFiles.toggle"
+    ],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "toggleExcludedFiles.toggle",
+                "title": "Toggle Excluded Files"
+            }
+        ],
+        "keybindings": [
+            {
+                "command": "toggleExcludedFiles.toggle",
+                "key": "ctrl+shift+[Period]",
+                "mac": "shift+cmd+[Period]"
+            }
+        ]
+    }
+}
